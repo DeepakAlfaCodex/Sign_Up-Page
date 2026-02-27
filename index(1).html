@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Domine:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Domine", serif;
+        background: linear-gradient(90deg, #fff3ee, #ffffff);
+      }
+
+      .box {
+        margin: 80px auto;
+        height: 510px;
+        width: 285px;
+        line-height: 15px;
+        border-radius: 25px;
+        box-shadow: 0 0 10px 5px #313030;
+      }
+      .box:hover {
+        transform: translateY(-5px);
+        transition-duration: 0.5s;
+        box-shadow: 0 10px 30px rgba(250, 114, 60, 0.5) !important;
+
+      }
+
+      .signup-content {
+        padding-left: 15px;
+        height: 90px;
+        border: 1px solid #ffffff;
+      }
+
+      .signup-content p {
+        opacity: 0.9;
+      }
+
+      .signup-form {
+        margin: 0 15px 0 15px;
+        border-radius: 10px;
+      }
+
+      .input-container fieldset {
+        border-radius: 15px;
+      }
+
+      fieldset legend {
+        opacity: 0.7;
+      }
+
+      .input-container input {
+        border: none;
+        outline: none;
+      }
+      .input-container fieldset i {
+        opacity: 0.7;
+        position: relative;
+        left: 35px;
+      }
+
+      .input-text {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      input[type="checkbox"] {
+        transform: scale(0.8);
+        position: relative;
+        left: 5px;
+        accent-color: orangered;
+      }
+      .input-text input,
+      label {
+        font-size: 11px;
+        font-weight: 600;
+        position: relative;
+        right: 22px;
+      }
+      .input-text p {
+        font-size: 13px;
+        font-weight: 600;
+        color: orangered;
+      }
+
+      .input-text p:hover {
+        text-decoration: underline;
+        cursor: pointer;
+      }
+
+      .login-btn {
+        height: 35px;
+        border-radius: 10px;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        background-color: rgb(255, 95, 37);
+        cursor: pointer;
+      }
+      .login-btn a {
+        text-decoration: none;
+        text-align: center;
+        color: white;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 2px;
+        font-weight: 500;
+      }
+
+      #register:hover {
+        text-decoration: underline;
+      }
+
+      .login-btn:hover {
+        box-shadow: 0 5px 15px rgb(179, 85, 51);
+        transform: translateY(-6px) !important;
+        transition-duration: 0.5s;
+      }
+      .asking {
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+      }
+      .asking a {
+        color: orangered;
+        text-decoration: none;
+      }
+
+      .footer {
+        line-height: 25px;
+        margin-top: 25px;
+      }
+      .footer p {
+        text-align: center;
+        color: rgb(124, 111, 111);
+      }
+
+      .footer-icon {
+        text-align: center;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        font-size: 25px;
+        cursor: pointer;
+      }
+      .footer-icon img {
+        width: 28px;
+        height: 28px;
+      }
+
+      .footer-icon .meta {
+        color: #0866ff;
+      }
+
+      .footer-icon .x {
+        color: #1da1f2;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Domine", serif;
+        background: #fdfdfd;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+      }
+
+      .box {
+        background: #fff;
+        width: 300px;
+        padding: 20px;
+        border-radius: 30px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .box:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+
+      .input-container fieldset {
+        border: 1px solid #ddd;
+        border-radius: 15px;
+        transition: all 0.3s ease;
+        padding: 5px 15px;
+        margin-bottom: 10px;
+      }
+
+      .input-container fieldset:focus-within {
+        border-color: orangered;
+        box-shadow: 0 0 8px rgba(255, 69, 0, 0.2);
+        transform: scale(1.02);
+      }
+
+      .login-btn {
+        height: 45px;
+        border-radius: 12px;
+        background: linear-gradient(45deg, #ff5f25, #ff8c5f);
+        transition: all 0.3s ease;
+        border: none;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .login-btn a {
+        font-size: 16px;
+        font-weight: 600;
+        width: 100%;
+      }
+
+      .login-btn:hover {
+        filter: brightness(1.1);
+        box-shadow: 0 8px 20px rgba(255, 95, 37, 0.4);
+        transform: translateY(-2px);
+      }
+
+      .footer-icon i,
+      .footer-icon img {
+        padding: 10px;
+        border-radius: 50%;
+        background: #f9f9f9;
+        transition: all 0.3s ease;
+        border: 1px solid transparent;
+      }
+
+      .footer-icon i:hover,
+      .footer-icon img:hover {
+        background: #fff;
+        border-color: #eee;
+        transform: rotate(10deg) scale(1.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <div class="signup-content">
+        <h2>Good Afternoon!</h2>
+        <p>Welcome to Rara Mart</p>
+      </div>
+      <div class="signup-form">
+        <div class="input-container">
+          <fieldset>
+            <legend>Email</legend>
+            <input type="email" placeholder="Enter your email" />
+            <i class="fa-solid fa-envelope"></i>
+          </fieldset>
+          <br />
+          <fieldset>
+            <legend>Password</legend>
+            <input type="password" placeholder="Enter your password" />
+            <i class="fa-solid fa-eye"></i>
+          </fieldset>
+          <div class="input-text">
+            <input type="checkbox" name="" id="text" />
+            <label for="text">Remember Me</label>
+            <p>Reset Password?</p>
+          </div>
+          <br />
+          <div class="login-btn"><a href="">Login</a></div>
+          <p class="asking">Don't have account? <a href="" id="register">Register?</a></p>
+        </div>
+      </div>
+      <div class="footer">
+        <p style="font-weight: 500; font-family: Arial, Helvetica, sans-serif">
+          OR Login with
+        </p>
+        <div class="footer-icon">
+          <img src="google-color-icon.png" alt="" />
+          <i class="fa-brands fa-facebook-f meta"></i>
+          <i class="fa-brands fa-twitter x"></i>
+        </div>
+        <p style="font-size: 13px; font-weight: 600; opacity: 0.7">
+          By continuing you confirm that you agree <br />
+          with our Term & Condition
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
